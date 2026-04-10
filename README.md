@@ -1,2 +1,4 @@
 # HelloWorld
-this is hello worlds
+class helloworld{
+System.out.println("Hello World");
+}
